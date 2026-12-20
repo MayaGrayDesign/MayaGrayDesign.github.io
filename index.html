@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Maya Gray — Product &amp; UI Designer · Design Systems, Data-Viz &amp; Accessibility</title>
-  <meta name="description" content="Maya Gray — London-based Product &amp; UI Designer crafting data-dense interfaces, design systems, 14-color token pipelines, and WCAG 2.2 colorblind accessibility tools." />
-  <meta property="og:title" content="Maya Gray — Product &amp; UI Designer" />
-  <meta property="og:description" content="Structured UI for complex data. Includes an interactive 14-Color Palette to WCAG 2.2 AA/AAA Theme &amp; Colorblindness Simulator." />
+  <title>Maya Gray — Design Engineer &amp; Product UI · APCA/WCAG Color Systems</title>
+  <meta name="description" content="Maya Gray — London-based Design Engineer &amp; Product UI Designer building data-dense dark interfaces, APCA/WCAG 2.2 color tools, and AI/MCP design workflows." />
+  <meta property="og:title" content="Maya Gray — Design Engineer · APCA &amp; WCAG Palette Lab" />
+  <meta property="og:description" content="Paste a screenshot or JSON palette to auto-generate accessible dark/light UI tokens with APCA Lc, WCAG 2.2, colorblind collision detection, Tailwind v4 &amp; Figma Variables export." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://mayagraydesign.github.io/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,31 +19,26 @@
     "@type": "Person",
     "name": "Maya Gray",
     "url": "https://mayagraydesign.github.io/",
-    "jobTitle": "Product & UI Designer",
-    "description": "Product & UI Designer specializing in data-dense interfaces, design systems, extracted color token pipelines, and WCAG 2.2 colorblind accessibility audits.",
+    "jobTitle": "Design Engineer & Product UI Designer",
+    "description": "London-based Design Engineer specializing in extreme data-dense UI, APCA/WCAG 2.2 color systems, colorblind collision auditing, and developer tooling.",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "London",
       "addressCountry": "GB"
     },
-    "worksFor": {
-      "@type": "Organization",
-      "name": "iGaming Tools",
-      "url": "https://i-gaming.tools/"
-    },
     "knowsAbout": [
-      "Product Design",
+      "Design Engineering",
       "Design Systems",
-      "Data Visualization",
-      "WCAG 2.2 Accessibility",
+      "APCA & WCAG 2.2 Accessibility",
       "Colorblind UI Auditing",
-      "Developer Tools UX"
+      "Data-Dense Interfaces",
+      "Tailwind CSS & Figma Variables"
     ],
     "sameAs": [
       "https://x.com/maya_gray4593",
       "https://github.com/MayaGrayDesign",
+      "https://bsky.app/profile/mayagraydesign.github.io",
       "https://dev.to/mayagraydesign",
-      "https://bsky.app/profile/mayagray-ui.bsky.social",
       "https://dribbble.com/",
       "https://www.behance.net/",
       "https://medium.com/"
@@ -76,6 +71,13 @@
           0.004733  0.691367  0.303900 0 0
           0        0         0        1 0" />
       </filter>
+      <filter id="cvd-achromatopsia">
+        <feColorMatrix type="matrix" values="
+          0.2126 0.7152 0.0722 0 0
+          0.2126 0.7152 0.0722 0 0
+          0.2126 0.7152 0.0722 0 0
+          0      0      0      1 0" />
+      </filter>
     </defs>
   </svg>
 
@@ -89,8 +91,8 @@
         <span class="brand-loc">London, UK</span>
       </a>
       <nav class="nav" aria-label="Primary">
-        <a href="#lab">Palette &amp; A11y Lab</a>
-        <a href="#work">Focus Areas</a>
+        <a href="#lab">Palette &amp; APCA Lab</a>
+        <a href="#work">Craft Focus</a>
         <a href="#profiles">Profiles</a>
       </nav>
     </div>
@@ -100,34 +102,49 @@
     <section class="hero">
       <div class="eyebrow">
         <span class="eyebrow-dot"></span>
-        <span>PRODUCT UI · DATA-VIZ · WCAG 2.2 ACCESSIBILITY</span>
+        <span>DESIGN ENGINEERING · DATA-DENSE UI · APCA &amp; WCAG 2.2</span>
       </div>
-      <h1>Structured UI for <span class="accent">complex data.</span></h1>
+      <h1>Structured UI for <span class="accent">extreme data.</span></h1>
       <p class="lead">
-        I’m Maya Gray, a London-based Product &amp; UI Designer focused on developer interfaces,
-        data-dense catalogs, automated 14-color token systems, and colorblind accessibility audits
-        across 1,150+ interactive web titles.
+        I’m Maya Gray, a London-based Design Engineer &amp; Product UI Designer obsessed with
+        data-dense dark interfaces, APCA vs. WCAG contrast math, deterministic color token pipelines,
+        and zero-friction browser utilities.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#lab">Open WCAG Palette Lab</a>
+        <a class="btn btn-primary" href="#lab">Launch APCA / WCAG Lab</a>
+        <a class="btn btn-ghost" href="https://bsky.app/profile/mayagraydesign.github.io" target="_blank" rel="noopener">Bluesky</a>
         <a class="btn btn-ghost" href="https://github.com/MayaGrayDesign" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn btn-ghost" href="https://x.com/maya_gray4593" target="_blank" rel="noopener">X / Twitter</a>
+        <a class="btn btn-ghost" href="https://x.com/maya_gray4593" target="_blank" rel="noopener">X</a>
       </div>
     </section>
 
-    <!-- Interactive Tool: 14-Color Palette -> WCAG 2.2 AA/AAA Theme & Colorblind Simulator -->
+    <!-- Interactive Tool v2: Screenshot / JSON -> APCA & WCAG 2.2 Auto-Theme + CVD Collision Audit -->
     <section id="lab" class="panel lab-panel" aria-labelledby="lab-heading">
       <div class="panel-head">
         <div>
-          <div class="mono-label"><span class="diamond"></span> INTERACTIVE TOOL · ZERO DEPENDENCIES</div>
-          <h2 id="lab-heading">14-Color Palette → WCAG 2.2 Theme &amp; Colorblind Simulator</h2>
+          <div class="mono-label"><span class="diamond"></span> ZERO LOGIN · CLIENT-SIDE CANVAS + APCA/WCAG ENGINE</div>
+          <h2 id="lab-heading">Screenshot / JSON → Auto-Theme, APCA &amp; Colorblind Lab</h2>
         </div>
         <div class="vision-toggle" role="group" aria-label="Color vision simulation">
           <button type="button" class="pill-btn active" data-vision="normal">Normal</button>
           <button type="button" class="pill-btn" data-vision="deuteranopia">Deuteranopia</button>
           <button type="button" class="pill-btn" data-vision="protanopia">Protanopia</button>
           <button type="button" class="pill-btn" data-vision="tritanopia">Tritanopia</button>
+          <button type="button" class="pill-btn" data-vision="achromatopsia">Mono</button>
         </div>
+      </div>
+
+      <!-- Dropzone + Paste Screenshot -->
+      <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Drop, select, or paste a UI screenshot to extract 14 colors">
+        <input id="file-input" type="file" accept="image/*" class="sr-only" />
+        <div class="dropzone-left">
+          <span class="drop-icon" aria-hidden="true">⌘V</span>
+          <div>
+            <div class="drop-title">Drop a UI screenshot, click to browse, or press <kbd>Ctrl+V</kbd> / <kbd>⌘V</kbd> anywhere</div>
+            <div class="mono-muted" id="drop-status">Runs 100% locally in your browser via Canvas k-means++ (no uploads, zero tracking).</div>
+          </div>
+        </div>
+        <img id="drop-thumb" class="drop-thumb hidden" alt="Uploaded screenshot preview" />
       </div>
 
       <div class="preset-bar">
@@ -136,23 +153,23 @@
       </div>
 
       <div class="sim-stage" id="sim-stage">
-        <div class="swatch-strip" id="swatch-strip" aria-label="14 extracted color swatches"></div>
+        <div class="swatch-strip" id="swatch-strip" aria-label="Extracted color swatches"></div>
 
         <div class="lab-grid">
           <div class="subcard">
             <div class="subcard-head">
-              <span class="mono-label">AUTO-THEMED CARD PREVIEW</span>
+              <span class="mono-label">AUTO-THEMED DATA-DENSE CARD</span>
               <span class="badge badge-ok" id="overall-badge">WCAG AAA</span>
             </div>
             <div class="preview-card" id="preview-card">
               <div class="preview-top">
-                <span class="preview-tag" id="preview-tag">LIVE CATALOG · 43 FIELDS</span>
+                <span class="preview-tag" id="preview-tag">DARK TELEMETRY · 43 FIELDS</span>
                 <span class="preview-chip" id="preview-chip">A11Y VERIFIED</span>
               </div>
               <h3 id="preview-title">Structured Data Component</h3>
               <p id="preview-body">
-                Surface, primary text, muted metadata, and interactive accents are automatically
-                selected from the 14-color palette to preserve readable contrast under CVD filters.
+                Surface, primary ink, muted metadata, and interactive accents are deterministically
+                derived from up to 14 colors and verified with both WCAG 2.2 and APCA Lc math.
               </p>
               <div class="preview-symbols" id="preview-symbols"></div>
               <div class="preview-actions">
@@ -164,28 +181,31 @@
 
           <div class="subcard">
             <div class="subcard-head">
-              <span class="mono-label">WCAG 2.2 CONTRAST AUDIT</span>
-              <span class="mono-muted">Luminance Formula</span>
+              <span class="mono-label">DUAL AUDIT: WCAG 2.2 + APCA Lc</span>
+              <span class="mono-muted" id="collision-pill">CVD Check</span>
             </div>
             <div class="contrast-list" id="contrast-list"></div>
+            <div class="collision-box" id="collision-box"></div>
           </div>
         </div>
       </div>
 
       <div class="custom-row">
-        <label for="custom-hex" class="mono-muted">Paste any comma-separated HEX colors (6–14):</label>
+        <label for="custom-hex" class="mono-muted">Paste HEX list or any JSON containing HEX codes (4–14 colors):</label>
         <div class="custom-input-wrap">
           <input id="custom-hex" type="text" spellcheck="false" autocomplete="off" />
-          <button id="apply-hex" type="button" class="btn btn-sm">Apply Palette</button>
+          <button id="apply-hex" type="button" class="btn btn-sm">Apply</button>
+          <button id="share-url" type="button" class="btn btn-sm">Share Link</button>
         </div>
       </div>
 
       <div class="export-box">
         <div class="export-head">
           <div class="export-tabs" role="tablist">
-            <button type="button" class="pill-btn active" data-export="css">CSS Variables</button>
-            <button type="button" class="pill-btn" data-export="tailwind">Tailwind Config</button>
-            <button type="button" class="pill-btn" data-export="tokens">W3C Tokens JSON</button>
+            <button type="button" class="pill-btn active" data-export="tailwind4">Tailwind v4 (@theme)</button>
+            <button type="button" class="pill-btn" data-export="css">CSS Variables</button>
+            <button type="button" class="pill-btn" data-export="figma">Figma Variables JSON</button>
+            <button type="button" class="pill-btn" data-export="json">Palette JSON</button>
           </div>
           <button id="copy-export" type="button" class="btn btn-sm">Copy</button>
         </div>
@@ -195,28 +215,27 @@
 
     <section id="work" class="work-grid">
       <article class="panel work-card">
-        <span class="mono-label">01 · ACCESSIBILITY DATASETS</span>
-        <h3>Colorblind &amp; Screen-Reader Audits</h3>
+        <span class="mono-label">01 · COLOR &amp; ACCESSIBILITY MATH</span>
+        <h3>APCA vs. WCAG 2.2 &amp; CVD Collision</h3>
         <p>
-          Turning opaque canvas UIs and dense visual tables into structured
-          <code>accessibility_notes</code> with shape-plus-luminance heuristics and real WCAG contrast gates.
+          Classic WCAG 2.2 often over-scores dark UI pairs while missing red/green state collisions.
+          Pairing <code>APCA Lc</code> with shape-plus-luminance heuristics catches real failures fast.
         </p>
       </article>
       <article class="panel work-card">
-        <span class="mono-label">02 · DESIGN SYSTEMS</span>
-        <h3>14-Color Token Extraction</h3>
+        <span class="mono-label">02 · EXTREME DATA-DENSE UI</span>
+        <h3>40+ Field Interfaces Without Clutter</h3>
         <p>
-          Mapping raw visual captures into deterministic semantic tokens (<code>surface</code>,
-          <code>text.primary</code>, <code>accent.warm</code>) so catalog cards stay legible automatically.
+          Turning heavy telemetry, dense comparison tables, and multi-state cards into scannable
+          components using <code>tabular-nums</code>, strict type scales, and deterministic tokens.
         </p>
       </article>
       <article class="panel work-card">
-        <span class="mono-label">03 · DEVELOPER UX</span>
-        <h3>Embeddable Widgets &amp; Data-Dense UI</h3>
+        <span class="mono-label">03 · DESIGNERS + MCP / CODE</span>
+        <h3>Real Data Over Lorem Ipsum</h3>
         <p>
-          Crafting low-friction embeds, WordPress blocks, OpenAPI documentation previews, and
-          regional demand sparklines for engineering teams at
-          <a href="https://i-gaming.tools/" target="_blank" rel="noopener">iGaming Tools</a>.
+          Shipping interactive browser playgrounds, Tailwind v4 / Figma Variables pipelines, and
+          live MCP-backed UI prototypes that stay synced with production schemas.
         </p>
       </article>
     </section>
@@ -224,10 +243,10 @@
     <section id="profiles" class="panel profiles-panel">
       <div class="mono-label">VERIFIED PROFILES</div>
       <div class="profile-links">
+        <a href="https://bsky.app/profile/mayagraydesign.github.io" target="_blank" rel="noopener">Bluesky (@mayagraydesign.github.io)</a>
         <a href="https://x.com/maya_gray4593" target="_blank" rel="noopener">X (@maya_gray4593)</a>
         <a href="https://github.com/MayaGrayDesign" target="_blank" rel="noopener">GitHub (MayaGrayDesign)</a>
         <a href="https://dev.to/mayagraydesign" target="_blank" rel="noopener">Dev.to</a>
-        <a href="https://bsky.app/profile/mayagray-ui.bsky.social" target="_blank" rel="noopener">Bluesky</a>
         <a href="https://dribbble.com/" target="_blank" rel="noopener">Dribbble</a>
         <a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a>
         <a href="https://medium.com/" target="_blank" rel="noopener">Medium</a>
@@ -237,7 +256,7 @@
 
   <footer class="footer container">
     <span>© 2026 Maya Gray · London, UK</span>
-    <span class="mono-muted">Built with semantic HTML, CSS &amp; real WCAG 2.2 luminance math.</span>
+    <span class="mono-muted">Vanilla HTML/CSS/JS · APCA 0.0.98G-4g &amp; WCAG 2.2 luminance math.</span>
   </footer>
 
   <script src="app.js"></script>

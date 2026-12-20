@@ -1,10 +1,8 @@
-# Maya Gray — Portfolio & WCAG 2.2 Palette Lab
+# Maya Gray — Portfolio & APCA / WCAG 2.2 Palette Lab (v2)
 
-Source for `https://mayagraydesign.github.io/`.
+Source for `https://mayagraydesign.github.io/` (also serves `/.well-known/atproto-did` for Bluesky custom domain verification).
 
 ## Includes
-- Clean single-page Product & UI Designer portfolio with embedded `schema.org/Person` JSON-LD entity graph (`sameAs` across verified profiles).
-- **14-Color Palette → WCAG 2.2 Theme & Colorblind Simulator:**
-  - Real WCAG 2.2 relative luminance contrast calculator (`AAA` / `AA` / `AA Large` / `FAIL`).
-  - Live SVG `feColorMatrix` simulation for **Deuteranopia**, **Protanopia**, and **Tritanopia**.
-  - 1-click export to **CSS Variables**, **Tailwind Config**, and **W3C Design Tokens JSON**.
+- **Screenshot / `Ctrl+V` Dropzone:** 100% client-side Canvas k-means++ extractor pulls up to 14 colors from any dropped/pasted UI screenshot in milliseconds.
+- **Dual Contrast Engine:** real **WCAG 2.2** luminance ratio (`AAA`/`AA`) alongside **APCA 0.0.98G-4g** (`Lc`) + numeric **CVD Collision Detector** under Deuteranopia, Protanopia, Tritanopia, and Achromatopsia.
+- **1-Click Exports & Share URL:** **Tailwind v4 (`@theme`)**, **CSS Variables**, **Figma Variables JSON**, **Palette JSON**, and shareable `#p=...` hash URLs.
